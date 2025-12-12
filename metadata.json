@@ -1,0 +1,7 @@
+{
+  "name": "NourishMama: Pregnancy Nutrition Companion",
+  "description": "A highly empathetic AI nutritionist designed to help pregnant women track meals, generate safe meal inspiration, and ensure optimal nutrient intake for every trimester.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
